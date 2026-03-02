@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working on **Python WebApp Project**
 
-- 🌱 I’m currently learning **database with Python and Facial Recognition**
+- 🌱 I’m currently learning **database with Python**
 
 - 👨‍💻 All of my projects are available at [https://github.com/AdrianAAsoft](https://github.com/AdrianAAsoft)
 
