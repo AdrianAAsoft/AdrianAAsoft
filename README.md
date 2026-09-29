@@ -2,9 +2,9 @@
 <h3 align="center">Coding in the zone...</h3>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=adrianaasoft&label=Profile%20views&color=590fa3&style=plastic" alt="adrianaasoft" /> </p>
 
-- 🔭 I’m currently working on **Python WebApp Project**
+- 🔭 I’m currently working on **No public repos**
 
-- 🌱 I’m currently learning **database with Python**
+- 🌱 I’m currently learning **TypeScript**
 
 - 👨‍💻 All of my projects are available at [https://github.com/AdrianAAsoft](https://github.com/AdrianAAsoft)
 
